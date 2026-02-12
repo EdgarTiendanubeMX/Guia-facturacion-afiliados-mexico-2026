@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de facturación para actividades de Afiliados - Tiendanube México</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: linear-gradient(180deg, #002060 0%, #0D2E80 25%, #1E40AF 60%, #0047BA 100%);
+      --color-bg-section: rgba(255, 255, 255, 0.97);
+      --color-primary: #1A73E8;
+      --color-primary-btn: #007BFF;
+      --color-text: #1f2937;
+      --color-text-on-dark: #FFFFFF;
+      --color-text-muted: #6b7280;
+      --color-border: #e5e7eb;
+      --color-accent: #f59e0b;
+      --shadow: 0 1px 3px rgba(0,0,0,.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,.12);
+      --radius: 12px;
+      --radius-btn: 10px;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 12px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--color-text);
+      background: #0D2E80;
+      background: linear-gradient(180deg, #002060 0%, #0D2E80 20%, #1E40AF 55%, #0047BA 100%);
+      min-height: 100vh;
+    }
+
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: linear-gradient(180deg, #002060 0%, #0D2E80 100%);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-header {
+      height: 43px;
+      width: auto;
+      margin-bottom: 2rem;
+      display: block;
+      filter: brightness(0) invert(1);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .5rem .6rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: .55rem 1rem;
+      color: var(--color-text-on-dark);
+      text-decoration: none;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 14px;
+      background: var(--color-primary-btn);
+      border: none;
+      transition: background .2s, transform .15s;
+    }
+
+    .nav-links a:hover {
+      background: #0056b3;
+      transform: translateY(-1px);
+    }
+
+    .nav-links a:focus {
+      outline: 2px solid var(--color-text-on-dark);
+      outline-offset: 2px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .section-inner {
+      background: var(--color-bg-section);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    main .section-inner {
+      display: none;
+    }
+
+    main .section-inner.panel-visible {
+      display: block;
+    }
+
+    section {
+      margin-bottom: 2rem;
+      scroll-margin-top: 1rem;
+    }
+
+    section:target .section-inner {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    h1 {
+      font-family: var(--font-sans);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #0D2E80;
+      margin: 0 0 1rem 0;
+      padding-bottom: .5rem;
+      border-bottom: 2px solid var(--color-primary);
+    }
+
+    h2 {
+      font-family: var(--font-sans);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--color-text);
+      margin: 2rem 0 1rem 0;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--color-text);
+      margin: 1.25rem 0 .5rem 0;
+    }
+
+    p {
+      margin: 0 0 1rem 0;
+      color: var(--color-text);
+    }
+
+    ul, ol {
+      margin: 0 0 1rem 0;
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: .35rem;
+    }
+
+    .card {
+      background: #f0f7ff;
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin: 1rem 0;
+      border: 1px solid rgba(26, 115, 232, 0.3);
+      box-shadow: var(--shadow);
+    }
+
+    .card.warning {
+      border-left: 4px solid var(--color-accent);
+      background: #fffbeb;
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .card.info {
+      border-left: 4px solid var(--color-primary);
+      background: #eff6ff;
+      border-color: rgba(26, 115, 232, 0.4);
+    }
+
+    .contact-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .contact-list li {
+      margin-bottom: .5rem;
+    }
+
+    .contact-list a {
+      color: var(--color-primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: .5rem;
+      color: var(--color-text);
+    }
+
+    select {
+      width: 100%;
+      max-width: 360px;
+      padding: .6rem .75rem;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      background: #fff;
+      cursor: pointer;
+    }
+
+    select:focus {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    .ejemplo-factura {
+      margin-top: 1rem;
+      padding: 1.25rem;
+      background: #f8fafc;
+      border-radius: var(--radius);
+      border: 1px solid var(--color-border);
+    }
+
+    .ejemplo-factura table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .95rem;
+    }
+
+    .ejemplo-factura th,
+    .ejemplo-factura td {
+      text-align: left;
+      padding: .5rem .75rem;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .ejemplo-factura th {
+      font-weight: 600;
+      color: var(--color-text-muted);
+      font-size: .85rem;
+    }
+
+    .ejemplo-factura tr:last-child td {
+      border-bottom: none;
+    }
+
+    .ejemplo-factura .total-row td {
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding-top: .75rem;
+    }
+
+    .placeholder-ejemplo {
+      color: var(--color-text-muted);
+      font-style: italic;
+    }
+
+    .fiscal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .9rem;
+      margin: 1rem 0;
+    }
+
+    .fiscal-table th,
+    .fiscal-table td {
+      padding: .6rem .75rem;
+      border: 1px solid var(--color-border);
+      text-align: left;
+    }
+
+    .fiscal-table th {
+      background: #eef2ff;
+      font-weight: 600;
+      color: #0D2E80;
+    }
+
+    .fiscal-table td.si {
+      color: #0D2E80;
+      font-weight: 500;
+    }
+
+    .fiscal-table td.dep {
+      color: var(--color-text-muted);
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+    }
+
+    /* Ejemplo visual tipo CFDI */
+    .cfdi-ejemplo {
+      margin-top: 1.5rem;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #fff;
+      font-size: .85rem;
+      max-width: 640px;
+    }
+
+    .cfdi-ejemplo .cfdi-titulo {
+      background: #0D2E80;
+      color: #fff;
+      padding: .6rem 1rem;
+      font-weight: 700;
+      font-size: .95rem;
+    }
+
+    .cfdi-ejemplo .cfdi-cuerpo {
+      padding: 1rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .cfdi-ejemplo .cfdi-fila {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .cfdi-ejemplo .cfdi-emisor,
+    .cfdi-ejemplo .cfdi-receptor,
+    .cfdi-ejemplo .cfdi-comprobante {
+      padding: .6rem .75rem;
+      background: #f8fafc;
+      border-radius: 8px;
+      border: 1px solid var(--color-border);
+    }
+
+    .cfdi-ejemplo .cfdi-emisor h4,
+    .cfdi-ejemplo .cfdi-receptor h4,
+    .cfdi-ejemplo .cfdi-comprobante h4 {
+      margin: 0 0 .5rem 0;
+      font-size: .8rem;
+      color: #0D2E80;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+    }
+
+    .cfdi-ejemplo .cfdi-emisor p,
+    .cfdi-ejemplo .cfdi-receptor p,
+    .cfdi-ejemplo .cfdi-comprobante p {
+      margin: .2rem 0;
+      font-size: .8rem;
+    }
+
+    .cfdi-ejemplo .cfdi-conceptos {
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .cfdi-ejemplo .cfdi-conceptos table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .75rem;
+    }
+
+    .cfdi-ejemplo .cfdi-conceptos th,
+    .cfdi-ejemplo .cfdi-conceptos td {
+      padding: .4rem .5rem;
+      border: 1px solid var(--color-border);
+      text-align: left;
+    }
+
+    .cfdi-ejemplo .cfdi-conceptos th {
+      background: #eef2ff;
+      font-weight: 600;
+      color: #0D2E80;
+    }
+
+    .cfdi-ejemplo .cfdi-desc {
+      padding: .5rem .75rem;
+      background: #f0f7ff;
+      border-top: 1px solid var(--color-border);
+      font-size: .8rem;
+    }
+
+    .cfdi-ejemplo .cfdi-impuestos-concepto {
+      padding: .5rem .75rem;
+      background: #f8fafc;
+      border-top: 1px solid var(--color-border);
+      font-size: .75rem;
+    }
+
+    .cfdi-ejemplo .cfdi-impuestos-concepto table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .cfdi-ejemplo .cfdi-impuestos-concepto td {
+      padding: .2rem .4rem;
+      border: none;
+    }
+
+    .cfdi-ejemplo .cfdi-pago-totales {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .cfdi-ejemplo .cfdi-pago,
+    .cfdi-ejemplo .cfdi-totales {
+      padding: .75rem;
+      background: #f8fafc;
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+    }
+
+    .cfdi-ejemplo .cfdi-totales .cfdi-total-final {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0D2E80;
+      margin-top: .5rem;
+      padding-top: .5rem;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .cfdi-ejemplo .cfdi-sellos {
+      margin-top: 1rem;
+      padding: .75rem;
+      background: #f1f5f9;
+      border-radius: 8px;
+      font-size: .7rem;
+      font-family: monospace;
+      color: var(--color-text-muted);
+      word-break: break-all;
+    }
+
+    .cfdi-ejemplo .cfdi-sellos p {
+      margin: .3rem 0;
+      font-size: .7rem;
+    }
+
+    @media (max-width: 640px) {
+      .cfdi-ejemplo .cfdi-fila {
+        grid-template-columns: 1fr;
+      }
+      .cfdi-ejemplo .cfdi-pago-totales {
+        grid-template-columns: 1fr;
+      }
+      .cfdi-ejemplo .cfdi-conceptos table {
+        font-size: .65rem;
+      }
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        max-width: 280px;
+      }
+      .nav-links a {
+        text-align: center;
+      }
+      .fiscal-table {
+        font-size: .8rem;
+      }
+      .fiscal-table th,
+      .fiscal-table td {
+        padding: .4rem .5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav-wrap" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-btn" aria-label="Ir al inicio" data-panel="inicio">
+        <img class="logo-header" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Logo_de_Tiendanube.svg" alt="Tiendanube" width="168" height="43">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-btn" data-panel="inicio">Inicio</a></li>
+        <li><a href="#fee-actividades" class="nav-btn" data-panel="fee-actividades">Fee por actividades</a></li>
+        <li><a href="#fee-tiendas" class="nav-btn" data-panel="fee-tiendas">Fee variable tiendas</a></li>
+        <li><a href="#comision-portal" class="nav-btn" data-panel="comision-portal">Comisión en portal</a></li>
+        <li><a href="#ejemplo-facturacion" class="nav-btn" data-panel="ejemplo-facturacion">Ejemplo por régimen</a></li>
+        <li><a href="#datos-fiscales" class="nav-btn" data-panel="datos-fiscales">Datos fiscales</a></li>
+        <li><a href="#requisitos-fiscales" class="nav-btn" data-panel="requisitos-fiscales">Requisitos fiscales</a></li>
+        <li><a href="#documentacion" class="nav-btn" data-panel="documentacion">Documentación y envío</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <div class="section-inner panel-visible" data-panel="inicio">
+      <h1>Guía de facturación para actividades de Afiliados</h1>
+      <p class="intro">
+        Esta guía resume el proceso de facturación ante Tiendanube México para el programa de Afiliados: fees por actividades, fee variable por creación de tiendas, documentación necesaria y ejemplos por régimen fiscal.
+      </p>
+      <p>
+        <strong>⚠️ Asegúrate de cumplir los requisitos de cada tipo de ingreso y de cuadrar montos con el equipo de Afiliados antes de emitir tus facturas.</strong>
+      </p>
+      </div>
+    </section>
+
+    <section id="fee-actividades">
+      <div class="section-inner" data-panel="fee-actividades">
+      <h1>Fee por ejecución de actividades</h1>
+      <p>Challenges, talleres, webinars, masterclass, cursos y más. <strong>$5,000 MXN por cada actividad.</strong></p>
+
+      <h2>1. Requisitos previos</h2>
+      <ul>
+        <li>Dejar en el formulario de registro: testigos de tu convocatoria, grabación del taller y enlace a tu grupo de WhatsApp.</li>
+        <li>Sin esta información no se puede procesar la factura.</li>
+        <li>Si generaste 2 actividades (taller/challenge/curso/masterclass) a partir de una misma convocatoria, solo cuenta como 1 actividad.</li>
+      </ul>
+
+      <h2>2. Cómo generar la factura</h2>
+      <ul>
+        <li><strong>Concepto:</strong> &quot;[#] - [Tipo de actividad] - Tiendanube [Mes de la actividad]&quot;<br>
+          Ejemplos: &quot;1er-Taller-Tiendanube Enero 2026&quot; o &quot;2do-Challenge-Tiendanube Enero 2026&quot;</li>
+        <li><strong>Monto:</strong> $5,000 MXN por cada actividad.</li>
+      </ul>
+      <div class="card warning">
+        <strong>Importante:</strong> Debes generar 1 factura por cada actividad realizada.
+      </div>
+      </div>
+    </section>
+
+    <section id="fee-tiendas">
+      <div class="section-inner" data-panel="fee-tiendas">
+      <h1>Fee variable por creación de tiendas</h1>
+      <p><strong>$1,000 MXN por cada tienda</strong> que cumpla los requisitos.</p>
+
+      <h2>1. Requisitos previos</h2>
+      <ul>
+        <li>Todas las tiendas deben haberse creado con tu enlace de afiliado de Tiendanube México (puedes revisar el número en tu portal de partner).</li>
+        <li>El fee aplica solo para tiendas que contraten un plan <strong>anual</strong> de Tiendanube México.</li>
+        <li>El fee aplica solo para <strong>tiendas nuevas</strong>; renovaciones no aplican.</li>
+      </ul>
+
+      <h2>2. Cómo generar la factura</h2>
+      <ul>
+        <li><strong>Concepto:</strong> &quot;Fee variable-Creación de Tiendas-[Número de tiendas]-Tiendanube [Mes]&quot;<br>
+          Ejemplo: &quot;Fee variable-Creación de Tiendas-8-Tiendanube Enero 2026&quot;</li>
+        <li>Los primeros días de cada mes, Tiendanube publica los resultados del mes anterior para que cuadres con tu portal de partner.</li>
+        <li><strong>Monto:</strong> $1,000 MXN por cada tienda que cumpla los requisitos.</li>
+      </ul>
+      <div class="card warning">
+        <strong>Importante:</strong> Debes generar una sola factura por el total de tiendas del mes.
+      </div>
+      </div>
+    </section>
+
+    <section id="comision-portal">
+      <div class="section-inner" data-panel="comision-portal">
+      <h1>Comisión por defecto en tu portal de partner</h1>
+      <p>Además de los fees anteriores, en tu portal aparece una comisión por cada persona que contrata un plan con tu enlace: equivale a los <strong>2 primeros meses</strong> del plan (con el descuento del 1.º mes si aplica).</p>
+      <p><strong>Ejemplo:</strong> Alguien contrata un plan de $99 MXN. 1.º mes: $99 − 25% = $74.25 MXN; 2.º mes: $99 MXN. Comisión total = $74.25 + $99 = $173.25 MXN.</p>
+      <h2>¿Cómo facturar este monto?</h2>
+      <p>Este monto se factura desde tu mismo portal de partner, siguiendo el proceso que ahí se indica. <strong>No debes enviar esta factura al equipo de Afiliados de Tiendanube México.</strong> Puedes acumularlo y retirarlo cuando decidas; no tiene fecha de caducidad.</p>
+      </div>
+    </section>
+
+    <section id="ejemplo-facturacion">
+      <div class="section-inner" data-panel="ejemplo-facturacion">
+      <h1>Ejemplo de facturación por régimen fiscal</h1>
+      <p>Ejemplo con un <strong>total de $1,000 MXN</strong> (Fee por Actividades). El IVA y las retenciones dependen de tu régimen fiscal. Elige tu régimen para ver el desglose y el ejemplo de factura tipo CFDI.</p>
+
+      <label for="regimen-select">Selecciona tu régimen fiscal</label>
+      <select id="regimen-select" aria-label="Selección de régimen fiscal">
+        <option value="">-- Elige un régimen --</option>
+        <option value="pf-actividades">Personas Físicas con Actividades Empresariales y Profesionales</option>
+        <option value="resico-pf">Régimen Simplificado de Confianza (Persona Física)</option>
+        <option value="resico-pm">Régimen Simplificado de Confianza (Persona Moral)</option>
+        <option value="general-pm">General de Ley Personas Morales</option>
+        <option value="sueldos">Sueldos y Salarios e Ingresos Asimilados a Salarios</option>
+        <option value="arrendamiento">Arrendamiento</option>
+        <option value="extranjero">Residentes en el Extranjero sin Establecimiento Permanente</option>
+        <option value="incorporacion">Incorporación Fiscal</option>
+        <option value="plataformas">Régimen de Actividades con Ingresos vía Plataformas Tecnológicas</option>
+        <option value="servicios-prof">Servicios Profesionales</option>
+      </select>
+
+      <div id="contenedor-ejemplo" class="ejemplo-factura" aria-live="polite">
+        <p id="texto-placeholder" class="placeholder-ejemplo">Selecciona un régimen para ver el desglose y el ejemplo de factura (total $1,000 MXN, Fee por Actividades).</p>
+        <div id="tabla-ejemplo" hidden></div>
+        <div id="cfdi-ejemplo" class="cfdi-ejemplo" hidden aria-label="Ejemplo visual de factura CFDI"></div>
+      </div>
+      </div>
+    </section>
+
+    <section id="datos-fiscales">
+      <div class="section-inner" data-panel="datos-fiscales">
+      <h1>Datos fiscales de Tiendanube México</h1>
+      <p>Utiliza esta información en tu facturación electrónica (alta en tu PAC/servidor de facturación). Los datos corresponden a la Constancia de Situación Fiscal (CSF) de Tiendanube México.</p>
+      <div class="card info">
+        <p><strong>RFC:</strong> NSM1805295G4</p>
+        <p><strong>Denominación / Razón social:</strong> NUVEM SHOP MEXICO</p>
+        <p><strong>Nombre comercial:</strong> NUVEM SHOP MEXICO, SAPI DE CV</p>
+        <p><strong>Régimen capital:</strong> Sociedad Anónima Promotora de Inversión de Capital Variable</p>
+        <p><strong>Régimen fiscal:</strong> Régimen General de Ley Personas Morales</p>
+        <p><strong>Domicilio fiscal (registrado en CSF):</strong></p>
+        <ul style="margin-top:0;">
+          <li>Vialidad: Av. Sonora</li>
+          <li>Número exterior: 46 · Interior: Oficina 201</li>
+          <li>Colonia: Roma Norte</li>
+          <li>CP: 06700</li>
+          <li>Localidad: Cuauhtémoc</li>
+          <li>Municipio / Alcaldía: Cuauhtémoc</li>
+          <li>Entidad federativa: Ciudad de México</li>
+          <li>Entre calles: Durango y Sinaloa</li>
+        </ul>
+      </div>
+      <p>Verifica siempre con la Constancia de Situación Fiscal (CSF) actualizada de Tiendanube México que te proporcione el equipo.</p>
+      </div>
+    </section>
+
+    <section id="requisitos-fiscales">
+      <div class="section-inner" data-panel="requisitos-fiscales">
+      <h1>Requisitos fiscales y retenciones</h1>
+      <p>Tiendanube requiere verificar tu régimen fiscal (Constancia de Situación Fiscal del SAT) para aplicar los impuestos y retenciones correctos. Resumen según tipo de régimen:</p>
+      <table class="fiscal-table" aria-label="Impuestos y retenciones por régimen fiscal">
+        <thead>
+          <tr>
+            <th>Régimen fiscal</th>
+            <th>IVA 16%</th>
+            <th>Ret. IVA 10.6666%</th>
+            <th>Ret. ISR 1.25%</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personas Físicas con Actividades Empresariales y Profesionales</td>
+            <td class="si">Aplica</td>
+            <td class="dep">Según tipo de servicio</td>
+            <td class="dep">Según tipo de servicio</td>
+          </tr>
+          <tr>
+            <td>Régimen Simplificado de Confianza (Persona Física)</td>
+            <td class="si">Aplica</td>
+            <td class="si">Aplica</td>
+            <td class="si">Aplica</td>
+          </tr>
+          <tr>
+            <td>Régimen Simplificado de Confianza (Persona Moral)</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>General de Ley Personas Morales</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Sueldos y Salarios e Ingresos Asimilados a Salarios</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Arrendamiento</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Residentes en el Extranjero sin E.P. en México</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Incorporación Fiscal</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Plataformas Tecnológicas</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>Servicios Profesionales</td>
+            <td class="si">Aplica</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Para RESICO (Persona Física) que presta servicios a una persona moral como Tiendanube, las facturas deben incluir retención de IVA 10.6666% y retención de ISR 1.25%, según el Reglamento de la Ley del IVA y la Ley del ISR.</p>
+      <h2>Consideraciones generales para la factura</h2>
+      <ul>
+        <li><strong>Forma de pago:</strong> &quot;Por definir&quot; (liquidación por transferencia, 30 días de crédito).</li>
+        <li><strong>Descripción:</strong> Servicio o producto entregado + mes. Ejemplo: &quot;SERVICIOS AFILIADOS FEBRERO 2026&quot;.</li>
+        <li><strong>Uso de CFDI:</strong> Gastos en general.</li>
+        <li><strong>Método de pago:</strong> PPD (Pagos en Parcialidades o Diferidos).</li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="documentacion">
+      <div class="section-inner" data-panel="documentacion">
+      <h1>Documentación necesaria y envío</h1>
+      <h2>Documentos que debes enviar</h2>
+      <ul>
+        <li>Factura en formato <strong>PDF y XML</strong></li>
+        <li><strong>Constancia de Situación Fiscal</strong> actualizada</li>
+        <li><strong>Carátula bancaria</strong> (cuenta a la que se hará la transferencia)</li>
+      </ul>
+      <p>Esta documentación debe acompañar a todas las facturas que envíes cada mes. Asegúrate de haber cuadrado el monto con el equipo de Afiliados antes de facturar.</p>
+      <h2>Envío de facturas al equipo de Afiliados</h2>
+      <p>Envía las facturas (Fees por actividades y Fee variable por tiendas) al equipo de Afiliados México:</p>
+      <ul class="contact-list">
+        <li><a href="mailto:edgar.escartin@tiendanube.com">edgar.escartin@tiendanube.com</a></li>
+        <li><a href="mailto:paulina.mora@tiendanube.com">paulina.mora@tiendanube.com</a></li>
+      </ul>
+      <div class="card info">
+        Las facturas se procesan en un periodo de aproximadamente 30 días, siempre que la información sea correcta. Cualquier duda puedes contactar al equipo de Tiendanube México por el grupo de WhatsApp o por correo electrónico.
+      </div>
+      <h2>Alta bancaria</h2>
+      <p>Para darte de alta en el banco necesitas enviar: carátula bancaria y correo electrónico para envío de comprobantes de pago. Incluir: nombre del banco, beneficiario, dirección del beneficiario, número de CLABE y número de cuenta.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      function mostrarPanel(panelId) {
+        var paneles = document.querySelectorAll('main .section-inner');
+        paneles.forEach(function (el) {
+          el.classList.toggle('panel-visible', el.getAttribute('data-panel') === panelId);
+        });
+      }
+
+      document.querySelectorAll('.nav-btn').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          var id = this.getAttribute('data-panel') || (this.getAttribute('href') || '').replace('#', '');
+          if (id) {
+            mostrarPanel(id);
+            history.replaceState(null, '', '#' + id);
+          }
+        });
+      });
+
+      if (location.hash) {
+        var id = location.hash.replace('#', '');
+        if (document.querySelector('.section-inner[data-panel="' + id + '"]')) {
+          mostrarPanel(id);
+        }
+      }
+    })();
+  </script>
+  <script>
+    (function () {
+      var TOTAL_FACTURA = 1000;
+      var IVA_PORC = 0.16;
+      var RET_IVA_PORC = 10.6666 / 100;
+      var RET_ISR_PORC = 1.25 / 100;
+
+      var ejemplos = {
+        'pf-actividades': {
+          titulo: 'Personas Físicas con Actividades Empresariales y Profesionales',
+          regimenFiscal: 'Personas Físicas con Actividades Empresariales y Profesionales',
+          conRetenciones: true,
+          nota: 'Retenciones aplican según el tipo de servicio; este ejemplo asume que aplican ambas.'
+        },
+        'resico-pf': {
+          titulo: 'Régimen Simplificado de Confianza (Persona Física)',
+          regimenFiscal: 'Régimen Simplificado de Confianza',
+          conRetenciones: true
+        },
+        'resico-pm': {
+          titulo: 'Régimen Simplificado de Confianza (Persona Moral)',
+          regimenFiscal: 'Régimen Simplificado de Confianza',
+          conRetenciones: false
+        },
+        'general-pm': {
+          titulo: 'General de Ley Personas Morales',
+          regimenFiscal: 'General de Ley Personas Morales',
+          conRetenciones: false
+        },
+        'sueldos': {
+          titulo: 'Sueldos y Salarios e Ingresos Asimilados a Salarios',
+          regimenFiscal: 'Sueldos y Salarios e Ingresos Asimilados a Salarios',
+          conRetenciones: false
+        },
+        'arrendamiento': {
+          titulo: 'Arrendamiento',
+          regimenFiscal: 'Arrendamiento',
+          conRetenciones: false
+        },
+        'extranjero': {
+          titulo: 'Residentes en el Extranjero sin E.P. en México',
+          regimenFiscal: 'Residentes en el Extranjero sin Establecimiento Permanente en México',
+          conRetenciones: false
+        },
+        'incorporacion': {
+          titulo: 'Incorporación Fiscal',
+          regimenFiscal: 'Incorporación Fiscal',
+          conRetenciones: false
+        },
+        'plataformas': {
+          titulo: 'Régimen Plataformas Tecnológicas',
+          regimenFiscal: 'Régimen de las Actividades Empresariales con ingresos a través de Plataformas Tecnológicas',
+          conRetenciones: false
+        },
+        'servicios-prof': {
+          titulo: 'Servicios Profesionales',
+          regimenFiscal: 'Servicios Profesionales',
+          conRetenciones: false
+        }
+      };
+
+      function formatoMoneda(num) {
+        return new Intl.NumberFormat('es-MX', {
+          style: 'currency',
+          currency: 'MXN',
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        }).format(num);
+      }
+
+      function escaparHtml(texto) {
+        if (!texto) return '';
+        var div = document.createElement('div');
+        div.textContent = texto;
+        return div.innerHTML;
+      }
+
+      function calcularMontos(conRetenciones) {
+        var subtotal, iva, retIva = 0, retIsr = 0;
+        if (conRetenciones) {
+          subtotal = Math.round((TOTAL_FACTURA / (1 + IVA_PORC - RET_IVA_PORC - RET_ISR_PORC)) * 100) / 100;
+          iva = Math.round(subtotal * IVA_PORC * 100) / 100;
+          retIva = Math.round(subtotal * RET_IVA_PORC * 100) / 100;
+          retIsr = Math.round(subtotal * RET_ISR_PORC * 100) / 100;
+        } else {
+          subtotal = Math.round((TOTAL_FACTURA / (1 + IVA_PORC)) * 100) / 100;
+          iva = Math.round((TOTAL_FACTURA - subtotal) * 100) / 100;
+        }
+        return { subtotal: subtotal, iva: iva, retIva: retIva, retIsr: retIsr, total: TOTAL_FACTURA };
+      }
+
+      function renderTabla(conRetenciones) {
+        var m = calcularMontos(conRetenciones);
+        var html = '<table><thead><tr><th>Concepto</th><th style="text-align:right;">Monto (MXN)</th></tr></thead><tbody>';
+        html += '<tr><td>Subtotal</td><td style="text-align:right;">' + formatoMoneda(m.subtotal) + '</td></tr>';
+        html += '<tr><td>IVA 16%</td><td style="text-align:right;">' + formatoMoneda(m.iva) + '</td></tr>';
+        if (conRetenciones) {
+          html += '<tr><td>Retención IVA 10.6666%</td><td style="text-align:right;">− ' + formatoMoneda(m.retIva) + '</td></tr>';
+          html += '<tr><td>Retención ISR 1.25%</td><td style="text-align:right;">− ' + formatoMoneda(m.retIsr) + '</td></tr>';
+        }
+        html += '<tr class="total-row"><td>Total (a pagar por Tiendanube)</td><td style="text-align:right;">' + formatoMoneda(m.total) + '</td></tr>';
+        html += '</tbody></table>';
+        return html;
+      }
+
+      function renderCfdi(regimenNombre, conRetenciones, m) {
+        var valorUnitario = m.subtotal;
+        var descEmisor = escaparHtml(regimenNombre);
+        var s = '<div class="cfdi-titulo">Comprobante Fiscal Digital por Internet (CFDI) — Ejemplo</div>';
+        s += '<div class="cfdi-cuerpo">';
+        s += '<div class="cfdi-fila">';
+        s += '<div class="cfdi-emisor"><h4>Emisor</h4>';
+        s += '<p><strong>RFC emisor:</strong> xxxxxx</p>';
+        s += '<p><strong>Nombre emisor:</strong> xxxxxx</p>';
+        s += '<p><strong>Régimen fiscal:</strong> ' + descEmisor + '</p></div>';
+        s += '<div class="cfdi-receptor"><h4>Receptor</h4>';
+        s += '<p><strong>RFC receptor:</strong> NSM1805295G4</p>';
+        s += '<p><strong>Nombre receptor:</strong> NUVEM SHOP MEXICO</p>';
+        s += '<p><strong>Código postal receptor:</strong> 06700</p>';
+        s += '<p><strong>Régimen fiscal receptor:</strong> General de Ley Personas Morales</p>';
+        s += '<p><strong>Uso CFDI:</strong> Gastos en general.</p></div></div>';
+        s += '<div class="cfdi-fila">';
+        s += '<div class="cfdi-comprobante"><h4>Comprobante</h4>';
+        s += '<p><strong>Folio fiscal:</strong> xxxxxx</p>';
+        s += '<p><strong>No. de serie del CSD:</strong> xxxxxx</p>';
+        s += '<p><strong>Código postal, fecha y hora de emisión:</strong> xxxxxx</p>';
+        s += '<p><strong>Efecto de comprobante:</strong> Ingreso</p>';
+        s += '<p><strong>Exportación:</strong> No aplica</p></div></div>';
+        s += '<div class="cfdi-conceptos"><table><thead><tr><th>Clave producto/servicio</th><th>No. identificación</th><th>Cantidad</th><th>Clave unidad</th><th>Unidad</th><th>Valor unitario</th><th>Importe</th><th>Objeto impuesto</th></tr></thead><tbody><tr>';
+        s += '<td>83121703</td><td></td><td>1</td><td>E48</td><td>Unidad de servicio</td>';
+        s += '<td>' + valorUnitario.toFixed(3) + '</td><td>' + valorUnitario.toFixed(6) + '</td><td>Sí objeto de impuesto</td></tr></tbody></table>';
+        s += '<div class="cfdi-desc"><strong>Descripción:</strong> Fee por Actividades</div>';
+        s += '<div class="cfdi-impuestos-concepto"><table>';
+        s += '<tr><td><strong>IVA Traslado</strong></td><td>Base ' + valorUnitario.toFixed(6) + '</td><td>Tasa 16.00%</td><td>Importe ' + m.iva.toFixed(6) + '</td></tr>';
+        if (conRetenciones) {
+          s += '<tr><td><strong>IVA Retención</strong></td><td>Base ' + valorUnitario.toFixed(6) + '</td><td>Tasa 10.6667%</td><td>Importe ' + m.retIva.toFixed(6) + '</td></tr>';
+          s += '<tr><td><strong>ISR Retención</strong></td><td>Base ' + valorUnitario.toFixed(6) + '</td><td>Tasa 1.25%</td><td>Importe ' + m.retIsr.toFixed(6) + '</td></tr>';
+        }
+        s += '</table></div></div>';
+        s += '<div class="cfdi-pago-totales"><div class="cfdi-pago"><h4>Información de pago</h4>';
+        s += '<p><strong>Moneda:</strong> Peso Mexicano</p>';
+        s += '<p><strong>Forma de pago:</strong> Por definir</p>';
+        s += '<p><strong>Método de pago:</strong> Pago en parcialidades o diferido</p></div>';
+        s += '<div class="cfdi-totales"><h4>Resumen de totales</h4>';
+        s += '<p>Subtotal: ' + formatoMoneda(m.subtotal) + '</p>';
+        s += '<p>Impuestos trasladados: IVA 16.00% ' + formatoMoneda(m.iva) + '</p>';
+        if (conRetenciones) {
+          s += '<p>Impuestos retenidos: IVA ' + formatoMoneda(m.retIva) + '</p>';
+          s += '<p>Impuestos retenidos: ISR ' + formatoMoneda(m.retIsr) + '</p>';
+        }
+        s += '<p class="cfdi-total-final">Total: ' + formatoMoneda(m.total) + '</p></div></div>';
+        s += '<div class="cfdi-sellos"><p><strong>Sello digital del CFDI:</strong> xxxxxx</p>';
+        s += '<p><strong>Sello digital del SAT:</strong> xxxxxx</p>';
+        s += '<p><strong>Cadena original del complemento de certificación digital del SAT:</strong> xxxxxx</p></div>';
+        s += '<p class="placeholder-ejemplo" style="margin-top:0.75rem;font-size:0.8rem;">Ejemplo ilustrativo. Los campos con &quot;xxxxxx&quot; deben sustituirse por tus datos reales y los sellos por los generados por tu PAC al emitir el CFDI. Cumple con los requisitos de la guía: forma de pago Por definir, método PPD, uso CFDI Gastos en general.</p>';
+        s += '</div>';
+        return s;
+      }
+
+      var select = document.getElementById('regimen-select');
+      var placeholder = document.getElementById('texto-placeholder');
+      var tablaContainer = document.getElementById('tabla-ejemplo');
+      var cfdiContainer = document.getElementById('cfdi-ejemplo');
+
+      function actualizarEjemplo() {
+        var valor = select.value;
+        if (!valor || !ejemplos[valor]) {
+          placeholder.hidden = false;
+          tablaContainer.hidden = true;
+          cfdiContainer.hidden = true;
+          tablaContainer.innerHTML = '';
+          cfdiContainer.innerHTML = '';
+          return;
+        }
+        var config = ejemplos[valor];
+        var m = calcularMontos(config.conRetenciones);
+        placeholder.hidden = true;
+        tablaContainer.hidden = false;
+        cfdiContainer.hidden = false;
+        tablaContainer.innerHTML = '<p><strong>' + escaparHtml(config.titulo) + '</strong></p>' +
+          (config.nota ? '<p class="placeholder-ejemplo">' + escaparHtml(config.nota) + '</p>' : '') +
+          renderTabla(config.conRetenciones);
+        cfdiContainer.innerHTML = renderCfdi(config.regimenFiscal || config.titulo, config.conRetenciones, m);
+      }
+
+      select.addEventListener('change', actualizarEjemplo);
+    })();
+  </script>
+</body>
+</html>
